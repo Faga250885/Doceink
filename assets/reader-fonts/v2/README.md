@@ -1,6 +1,6 @@
 # Reader font catalog v2
 
-28 optional families chosen for 1-bit e-ink reading, converted to EPDFONT bitmap assets at 18, 22, 24, 25, 28, 30 and 36 px. Variable fonts are pinned to the instance recorded in catalog.json (Regular weight, small optical size). Files are downloaded to microSD only after the user selects a family.
+27 optional families chosen for 1-bit e-ink reading, converted to EPDFONT bitmap assets at 18, 22, 24, 25, 28, 30 and 36 px. Variable fonts are pinned to the instance recorded in catalog.json (Regular weight, small optical size). Files are downloaded to microSD only after the user selects a family.
 
 Sources: the official [Google Fonts repository](https://github.com/google/fonts). Each family keeps its SIL Open Font License alongside its assets.
 
@@ -22,7 +22,6 @@ Sources: the official [Google Fonts repository](https://github.com/google/fonts)
 | Fraunces | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/fraunces) | [OFL](fraunces/OFL.txt) |
 | Averia Serif Libre | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/averiaseriflibre) | [OFL](averiaseriflibre/OFL.txt) |
 | IM Fell English | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/imfellenglish) | [OFL](imfellenglish/OFL.txt) |
-| Atkinson Hyperlegible Next | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext) | [OFL](atkinsonnext/OFL.txt) |
 | Noto Sans | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosans) | [OFL](notosans/OFL.txt) |
 | Source Sans 3 | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/sourcesans3) | [OFL](sourcesans3/OFL.txt) |
 | Fira Sans | [Google Fonts](https://github.com/google/fonts/tree/main/ofl/firasans) | [OFL](firasans/OFL.txt) |

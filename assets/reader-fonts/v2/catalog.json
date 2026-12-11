@@ -911,63 +911,6 @@
     }
   },
   {
-    "name": "Atkinson Hyperlegible Next",
-    "slug": "atkinsonnext",
-    "source": "https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext",
-    "axes": {
-      "wght": 400
-    },
-    "license": "SIL Open Font License 1.1",
-    "assets": [
-      {
-        "size": 18,
-        "file": "atkinsonnext_18_2.ef",
-        "bytes": 14808,
-        "sha256": "d782c9be40d4d102c8e6b7c939fa012b27a4bd9ad61bc9f8ce5bf673f7feaad5"
-      },
-      {
-        "size": 22,
-        "file": "atkinsonnext_22_2.ef",
-        "bytes": 18759,
-        "sha256": "a0c3ceb265e42ef2b23fd09dad3cab6fdf5b1a62298266cde83f919fac166ce6"
-      },
-      {
-        "size": 24,
-        "file": "atkinsonnext_24_2.ef",
-        "bytes": 21219,
-        "sha256": "2f3fbb6c147f520a4657bd596a85c3eaa42e772c0b6925153c49dfce0355be22"
-      },
-      {
-        "size": 25,
-        "file": "atkinsonnext_25_2.ef",
-        "bytes": 22302,
-        "sha256": "3d08d6046057edb9a25763f5c6399e8de5911138f7f22b8a2a16c244c1059bc7"
-      },
-      {
-        "size": 28,
-        "file": "atkinsonnext_28_2.ef",
-        "bytes": 26149,
-        "sha256": "2127c4030a1de40f6b3e5d211c3ed65969451eb0d44f90c8bbe6c95b448d7452"
-      },
-      {
-        "size": 30,
-        "file": "atkinsonnext_30_2.ef",
-        "bytes": 29112,
-        "sha256": "cca3fde001da6deb1450f76a32cf60167d936d5b759a012910cfb43c66e1e150"
-      },
-      {
-        "size": 36,
-        "file": "atkinsonnext_36_2.ef",
-        "bytes": 39287,
-        "sha256": "55d9a710f533196da9bd4f619a8d96e4f6f0fcd2c9882e14b6151c05a358aae9"
-      }
-    ],
-    "license_asset": {
-      "bytes": 4431,
-      "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030"
-    }
-  },
-  {
     "name": "Noto Sans",
     "slug": "notosans",
     "source": "https://github.com/google/fonts/tree/main/ofl/notosans",
