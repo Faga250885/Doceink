@@ -1,0 +1,1592 @@
+[
+  {
+    "name": "Literata",
+    "slug": "literata",
+    "source": "https://github.com/google/fonts/tree/main/ofl/literata",
+    "axes": {
+      "opsz": 12,
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "literata_18_2.ef",
+        "bytes": 23529,
+        "sha256": "2daf4f8411750502de2c91301d38bfd6f64db0d62ee176600d0771f72d48790a"
+      },
+      {
+        "size": 22,
+        "file": "literata_22_2.ef",
+        "bytes": 30558,
+        "sha256": "f1a54f942bd2244ad01b8d0d9ffdb181fe151a3003268bd6d370f72e816caba9"
+      },
+      {
+        "size": 24,
+        "file": "literata_24_2.ef",
+        "bytes": 35000,
+        "sha256": "1755900f171c4d553d747311ab10fbcca892630ef036952a5ac1d99ef2ef006f"
+      },
+      {
+        "size": 25,
+        "file": "literata_25_2.ef",
+        "bytes": 37124,
+        "sha256": "4056b77b22ed8293767f14e43f11b33ae02781329f392d3aa5334a336162ea0a"
+      },
+      {
+        "size": 28,
+        "file": "literata_28_2.ef",
+        "bytes": 44403,
+        "sha256": "3a83c3b931c7e093422ca18aecd39c0fd7e20d68fc4b16187ddfe5ececf2123b"
+      },
+      {
+        "size": 30,
+        "file": "literata_30_2.ef",
+        "bytes": 49803,
+        "sha256": "62d2a1e4928d8d9a1fe883fb8079c2f56117993fe7e1c8b9774d5efad9a7d290"
+      },
+      {
+        "size": 36,
+        "file": "literata_36_2.ef",
+        "bytes": 67804,
+        "sha256": "e77b1748a5c6e3cb9895234d2fe2f127f8c08864fa6114eee47834282b04e2a5"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4389,
+      "sha256": "8742963604cd89dc81437811a850018fc03b2bfad686d7422c8235967c87614e"
+    }
+  },
+  {
+    "name": "Merriweather",
+    "slug": "merriweather",
+    "source": "https://github.com/google/fonts/tree/main/ofl/merriweather",
+    "axes": {
+      "wght": 400,
+      "opsz": 12
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "merriweather_18_2.ef",
+        "bytes": 32363,
+        "sha256": "860e016ae1001bd49024bc2d0beed6737cf843cd926dac11e71f76b553d77e6b"
+      },
+      {
+        "size": 22,
+        "file": "merriweather_22_2.ef",
+        "bytes": 43027,
+        "sha256": "b86a137e2223ed4c85fb24a2533e2ea37504a92b3f1938d3a15ee19dbf0a8a56"
+      },
+      {
+        "size": 24,
+        "file": "merriweather_24_2.ef",
+        "bytes": 49246,
+        "sha256": "a072c2630045e69916da17c32263067b46053be6a25db8a91510bcea1ca4461b"
+      },
+      {
+        "size": 25,
+        "file": "merriweather_25_2.ef",
+        "bytes": 52000,
+        "sha256": "513c1b5090bf5202d3a740812f4de838d8322b16ed23549b366814634a5db601"
+      },
+      {
+        "size": 28,
+        "file": "merriweather_28_2.ef",
+        "bytes": 62181,
+        "sha256": "84a4f4cf67206931c0164a3f6eebec11016c1e2b0c38f5c8dc60987ff820df69"
+      },
+      {
+        "size": 30,
+        "file": "merriweather_30_2.ef",
+        "bytes": 69332,
+        "sha256": "3ba222e7fd0aed92ba6dcf621e0177a6a551d77f9999deb91d7b83a3d72a5097"
+      },
+      {
+        "size": 36,
+        "file": "merriweather_36_2.ef",
+        "bytes": 94059,
+        "sha256": "89a884021dd36f36a0b7402c824d1d95b9e646657e264216547f25af016b792d"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4438,
+      "sha256": "715bd349bfa6116f99e351e1548321dcfa25b91df65502d22ca8d624557697d2"
+    }
+  },
+  {
+    "name": "Source Serif 4",
+    "slug": "sourceserif4",
+    "source": "https://github.com/google/fonts/tree/main/ofl/sourceserif4",
+    "axes": {
+      "wght": 400,
+      "opsz": 12
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "sourceserif4_18_2.ef",
+        "bytes": 19991,
+        "sha256": "6bd665de16731a9d707ac427f0dbf15e423392025c931ef03a38e01932dc8ffd"
+      },
+      {
+        "size": 22,
+        "file": "sourceserif4_22_2.ef",
+        "bytes": 25683,
+        "sha256": "385a1eae8e2d97f63be4e1b5f283a44c9b62d4e6d5c0a63185d039e98319264a"
+      },
+      {
+        "size": 24,
+        "file": "sourceserif4_24_2.ef",
+        "bytes": 29268,
+        "sha256": "f0dc9aca3a815ba0836b31f413d7c3e8bd09012cec47af90392c02dd94a13f0e"
+      },
+      {
+        "size": 25,
+        "file": "sourceserif4_25_2.ef",
+        "bytes": 30902,
+        "sha256": "b686f5707665dfbe56ebc07f2c7a772a04485638753cbc93b46bf298621a369e"
+      },
+      {
+        "size": 28,
+        "file": "sourceserif4_28_2.ef",
+        "bytes": 36404,
+        "sha256": "3b63cdcc36050c52c10d5c7f9a31715b1db9530d2e3c8fcc3576ae3e33970d46"
+      },
+      {
+        "size": 30,
+        "file": "sourceserif4_30_2.ef",
+        "bytes": 40724,
+        "sha256": "05e7d4ad6023e789bceefd494bf212f5ed56a6c863dfabdedb806a587ae78eaf"
+      },
+      {
+        "size": 36,
+        "file": "sourceserif4_36_2.ef",
+        "bytes": 55126,
+        "sha256": "a0bfc3d7f39a1d85b3f752942753d67e8fba03c5124bdba366a48612f54cfc9c"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4400,
+      "sha256": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9"
+    }
+  },
+  {
+    "name": "Charis SIL",
+    "slug": "charissil",
+    "source": "https://github.com/google/fonts/tree/main/ofl/charissil",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "charissil_18_2.ef",
+        "bytes": 29619,
+        "sha256": "43946a821280d5002c6e2ebffbcd07c5e33cbefa82c25ec7860fcaeaaa65eb51"
+      },
+      {
+        "size": 22,
+        "file": "charissil_22_2.ef",
+        "bytes": 38596,
+        "sha256": "42c06d639383b0519087ec04b6b5fa652fe95fe558aa7c9256cbb07cdd97aa6a"
+      },
+      {
+        "size": 24,
+        "file": "charissil_24_2.ef",
+        "bytes": 43974,
+        "sha256": "001d191815ba2ae2e0abe04bdbe95730462d5a5d16f7abac0326c9e09fe875fb"
+      },
+      {
+        "size": 25,
+        "file": "charissil_25_2.ef",
+        "bytes": 45357,
+        "sha256": "4b1ecb18b6351a550b28653438ddf2d5f578b661f0b078a220f64fa3e37ffef0"
+      },
+      {
+        "size": 28,
+        "file": "charissil_28_2.ef",
+        "bytes": 55682,
+        "sha256": "15293d559476581a6213d416d99fa7d717e94ebfa1a8c17e873c1abf5c896279"
+      },
+      {
+        "size": 30,
+        "file": "charissil_30_2.ef",
+        "bytes": 62005,
+        "sha256": "3b747234db148b0dec6df950e0d171d7d1c45563b79ff969215b87d7d13dccd5"
+      },
+      {
+        "size": 36,
+        "file": "charissil_36_2.ef",
+        "bytes": 83910,
+        "sha256": "30e58bb74f0c0918cdbdd2611b5fea00ae221fcbc117798d511cd085fdfe6d62"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4505,
+      "sha256": "0acda775b4dedaf980821f590206a692779ee495170018ee2b9caf1c50fc136a"
+    }
+  },
+  {
+    "name": "PT Serif",
+    "slug": "ptserif",
+    "source": "https://github.com/google/fonts/tree/main/ofl/ptserif",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "ptserif_18_2.ef",
+        "bytes": 15691,
+        "sha256": "e60696d64dbe2ea0897940e6f9225dc4f8c675f7b20706abaf934f94676d3b17"
+      },
+      {
+        "size": 22,
+        "file": "ptserif_22_2.ef",
+        "bytes": 20309,
+        "sha256": "3d7f5dbfbb99599ddb76bf085e78b14c091e9d972280e04401770da6e574933e"
+      },
+      {
+        "size": 24,
+        "file": "ptserif_24_2.ef",
+        "bytes": 22614,
+        "sha256": "c7ed9a351a5610ed35545879512b3cbf8991b6c8a29bfb70fc9a949ac1aad8d4"
+      },
+      {
+        "size": 25,
+        "file": "ptserif_25_2.ef",
+        "bytes": 24173,
+        "sha256": "1a39403955ab1968b41b973c439482d925e69e0cb3dda92986ea03d7ab60ec61"
+      },
+      {
+        "size": 28,
+        "file": "ptserif_28_2.ef",
+        "bytes": 28548,
+        "sha256": "6b32feb655652d4620a74fa41e38bd25c607caa1376c32095098bcad7720f8e0"
+      },
+      {
+        "size": 30,
+        "file": "ptserif_30_2.ef",
+        "bytes": 31724,
+        "sha256": "c93d0bb6812b51d40b07e85b5f7af30a58a18ca598010ada12ef084e171e64e2"
+      },
+      {
+        "size": 36,
+        "file": "ptserif_36_2.ef",
+        "bytes": 42837,
+        "sha256": "46c50a2e66d90f62870ad0734c742c9968e413b7b32b4cd37d14423ef377d981"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4434,
+      "sha256": "ddf311c28ddf5a5ad9747649837346b67bed9d356789c3072bb27dbce49e514d"
+    }
+  },
+  {
+    "name": "Andada Pro",
+    "slug": "andadapro",
+    "source": "https://github.com/google/fonts/tree/main/ofl/andadapro",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "andadapro_18_2.ef",
+        "bytes": 23543,
+        "sha256": "4e21a7f58ea9ff7bdbaebe03a77cbf90efa7bca4788fa55498c85b3ec4e33f29"
+      },
+      {
+        "size": 22,
+        "file": "andadapro_22_2.ef",
+        "bytes": 30327,
+        "sha256": "0408a14e681c5503f49f55cbbae3e414e46357b4c208f3185c6d9940ed75b101"
+      },
+      {
+        "size": 24,
+        "file": "andadapro_24_2.ef",
+        "bytes": 34403,
+        "sha256": "99225caaa8198b10c2bd58785ff43ff93f95d16f49311f7419cae1b6c54a0421"
+      },
+      {
+        "size": 25,
+        "file": "andadapro_25_2.ef",
+        "bytes": 36644,
+        "sha256": "5b932e6fa850659ac4e55fbbfe2c2a286d3238dad84261ea9746c6ead466b412"
+      },
+      {
+        "size": 28,
+        "file": "andadapro_28_2.ef",
+        "bytes": 43324,
+        "sha256": "20c4ccc5466da0d11ad01c0c49e00785bc5b0f8c91207c3a6fa728d2bc956083"
+      },
+      {
+        "size": 30,
+        "file": "andadapro_30_2.ef",
+        "bytes": 48331,
+        "sha256": "7dbf34483b13c93432956c3eeab00f31e169817806f8ac119ed22372198d8b51"
+      },
+      {
+        "size": 36,
+        "file": "andadapro_36_2.ef",
+        "bytes": 66086,
+        "sha256": "6f37a5cfe9e68137f396cbc05c1e4b77b9ee84b38f3f033f75f15bc84a3089ef"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4396,
+      "sha256": "34f84fc4cafb1090f253e429fcdd72e9adb059864edd5ba3ba19ff4f0586769e"
+    }
+  },
+  {
+    "name": "Alegreya",
+    "slug": "alegreya",
+    "source": "https://github.com/google/fonts/tree/main/ofl/alegreya",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "alegreya_18_2.ef",
+        "bytes": 21300,
+        "sha256": "d4b8285aa832d5eccb0157d0f215208cf692b7c265e9a89e16a79e2826b78a5d"
+      },
+      {
+        "size": 22,
+        "file": "alegreya_22_2.ef",
+        "bytes": 27669,
+        "sha256": "5f635fcbd8addd70a9f5980a1e3d7fb26b75ec2b04ffdc281ada1734b287cfe2"
+      },
+      {
+        "size": 24,
+        "file": "alegreya_24_2.ef",
+        "bytes": 31009,
+        "sha256": "9f1dfd3342290b5c5bcaabc7617e972c8a4121006d4504d1252a1731e84deb47"
+      },
+      {
+        "size": 25,
+        "file": "alegreya_25_2.ef",
+        "bytes": 32718,
+        "sha256": "fb8629303c2b2126483b4d5c4e97e72e1495f684e72a98ec2b0bc2f897ee64df"
+      },
+      {
+        "size": 28,
+        "file": "alegreya_28_2.ef",
+        "bytes": 38346,
+        "sha256": "8549d231d4a60ed44698227d222afd2dce94b6a1a7f627539c19acdfddfb6395"
+      },
+      {
+        "size": 30,
+        "file": "alegreya_30_2.ef",
+        "bytes": 42610,
+        "sha256": "d9b6be9dfd15e9c8ee9fc4d27852ef46e1830f8c075738f18dcffe556747cad1"
+      },
+      {
+        "size": 36,
+        "file": "alegreya_36_2.ef",
+        "bytes": 57079,
+        "sha256": "eb8c1ebb3361da5bd4d795f3627d9b347d8fe39d8fc617edb23e2e61d17087bf"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4395,
+      "sha256": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68"
+    }
+  },
+  {
+    "name": "Lora",
+    "slug": "lora",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lora",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "lora_18_2.ef",
+        "bytes": 19929,
+        "sha256": "12eb6af1ed40917e49d3cd2df8d63a9ec62f7445000e5a089343e878e29f7963"
+      },
+      {
+        "size": 22,
+        "file": "lora_22_2.ef",
+        "bytes": 25741,
+        "sha256": "2956b52069062a0e3718b1f208593b041088f52f9c0e07838b3d972d9ac4bdfe"
+      },
+      {
+        "size": 24,
+        "file": "lora_24_2.ef",
+        "bytes": 29249,
+        "sha256": "4bbd3c528cc440fef6c9c2325d931940849f07e14bae63b882750ef762f25d41"
+      },
+      {
+        "size": 25,
+        "file": "lora_25_2.ef",
+        "bytes": 30892,
+        "sha256": "e339cabb8ed9020e02835d5a9db81d61429dbe84ae2f2b7fabbe37eb81c41cc5"
+      },
+      {
+        "size": 28,
+        "file": "lora_28_2.ef",
+        "bytes": 36964,
+        "sha256": "adc8439917849e5c83b4ebdbfe60634a748db5827a1e61685065d0e81b6daab5"
+      },
+      {
+        "size": 30,
+        "file": "lora_30_2.ef",
+        "bytes": 41184,
+        "sha256": "b18768e4b47c13db14ddea11d3e346c61462507bea130827412e7c1aadcc319b"
+      },
+      {
+        "size": 36,
+        "file": "lora_36_2.ef",
+        "bytes": 55715,
+        "sha256": "79b7f339cf5fb7414379a8605be858f42681f180a8160228de4c5eef1d555fa5"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4423,
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716"
+    }
+  },
+  {
+    "name": "Vollkorn",
+    "slug": "vollkorn",
+    "source": "https://github.com/google/fonts/tree/main/ofl/vollkorn",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "vollkorn_18_2.ef",
+        "bytes": 23465,
+        "sha256": "25a06c2049e0b183bf6215993ad8c3317fe0595653d77e8ada782dde080230a9"
+      },
+      {
+        "size": 22,
+        "file": "vollkorn_22_2.ef",
+        "bytes": 30543,
+        "sha256": "f11858c2ab1fae86826f6cd39b75e301d73ff72f22e8e509d27542ee024735b0"
+      },
+      {
+        "size": 24,
+        "file": "vollkorn_24_2.ef",
+        "bytes": 34567,
+        "sha256": "b3ad8cbfe06c05ff8604c5418c82f7048f731ea16e077c61f1e83aeae793951f"
+      },
+      {
+        "size": 25,
+        "file": "vollkorn_25_2.ef",
+        "bytes": 36195,
+        "sha256": "ff1debdd6cfd4521b50004e7e0ce717d93dd78ccdbe5b36d8de81f0d46888f50"
+      },
+      {
+        "size": 28,
+        "file": "vollkorn_28_2.ef",
+        "bytes": 43053,
+        "sha256": "65a3be8a2882be6dd0f4dc12f7833b108f09d399f13cf73e80c4d981209b9a91"
+      },
+      {
+        "size": 30,
+        "file": "vollkorn_30_2.ef",
+        "bytes": 47887,
+        "sha256": "2e3df7aa8c7599c2551db6306ae716ba5b56ed17fef5b9c166aab202da5b5807"
+      },
+      {
+        "size": 36,
+        "file": "vollkorn_36_2.ef",
+        "bytes": 63927,
+        "sha256": "8aea62f76202a3ee116d64f38d0dda49ec983bf910b8a9ad69fbe7795e9b60f2"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4489,
+      "sha256": "53f9c99fa3d47f7d632a42ee7bab4a834a60a744f6026d676c3a223cef2b2ef3"
+    }
+  },
+  {
+    "name": "Faustina",
+    "slug": "faustina",
+    "source": "https://github.com/google/fonts/tree/main/ofl/faustina",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "faustina_18_2.ef",
+        "bytes": 21328,
+        "sha256": "0594aac66dd1a821d134e9c40f99e19bd2ea03aba7f37e80d26e83451766184d"
+      },
+      {
+        "size": 22,
+        "file": "faustina_22_2.ef",
+        "bytes": 27512,
+        "sha256": "3c27fcfad6bb38dfcc3970fde58a534273371115ae259746aae2e2733ffb3a94"
+      },
+      {
+        "size": 24,
+        "file": "faustina_24_2.ef",
+        "bytes": 30810,
+        "sha256": "b5f87c38507974f56f2f5b7806e07c132a68609f70bdce0dea0e5ef6bee5aa73"
+      },
+      {
+        "size": 25,
+        "file": "faustina_25_2.ef",
+        "bytes": 32749,
+        "sha256": "9488a3a621091c427d7b133a571cd32b008d2229c459621b342a0e7b2edb2889"
+      },
+      {
+        "size": 28,
+        "file": "faustina_28_2.ef",
+        "bytes": 38937,
+        "sha256": "06d952af1423bb74b416018fa90e6ea79c7b30c4780387fe86ba7537d21f88ce"
+      },
+      {
+        "size": 30,
+        "file": "faustina_30_2.ef",
+        "bytes": 43103,
+        "sha256": "c816b8c1a9b65946a740a7d917e5dff941c98ac0fd1fa21051bd82fb00b847de"
+      },
+      {
+        "size": 36,
+        "file": "faustina_36_2.ef",
+        "bytes": 58077,
+        "sha256": "69ca815cdd173f582ef595b3c2c600ddd3160f6d0fed9f31b36884ea27f56771"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4390,
+      "sha256": "2d8f6a7be96a15fd2deaa8e6b5320cec6c253216b5a8f7e1becccfc51147b877"
+    }
+  },
+  {
+    "name": "Piazzolla",
+    "slug": "piazzolla",
+    "source": "https://github.com/google/fonts/tree/main/ofl/piazzolla",
+    "axes": {
+      "wght": 400,
+      "opsz": 12
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "piazzolla_18_2.ef",
+        "bytes": 21712,
+        "sha256": "0262859a095ae9b44874a0ee6754392cbb0ad062fc0aed0d8618f9ad496d6553"
+      },
+      {
+        "size": 22,
+        "file": "piazzolla_22_2.ef",
+        "bytes": 28520,
+        "sha256": "dea521ee23ae2f62a9c256ed16933246dccbb2049f278ca7fc726eca62a6cb40"
+      },
+      {
+        "size": 24,
+        "file": "piazzolla_24_2.ef",
+        "bytes": 31965,
+        "sha256": "2a1e8eba37450b05e27bd4001953fa53da7b6ca8e725085551dcccd507f296df"
+      },
+      {
+        "size": 25,
+        "file": "piazzolla_25_2.ef",
+        "bytes": 34341,
+        "sha256": "b98a4460e1337a1fe326afa47e1ede0319320c86c03c14db46a98e183cb9dcc2"
+      },
+      {
+        "size": 28,
+        "file": "piazzolla_28_2.ef",
+        "bytes": 40856,
+        "sha256": "e9c6f0316c27f7a51802b7a76387414c620a10274f6a68d6b7a5bf7da1d0d673"
+      },
+      {
+        "size": 30,
+        "file": "piazzolla_30_2.ef",
+        "bytes": 45253,
+        "sha256": "c01617349a5c2debf26fa11670306290927ee59cda90950eff8399d4b32faf1c"
+      },
+      {
+        "size": 36,
+        "file": "piazzolla_36_2.ef",
+        "bytes": 60616,
+        "sha256": "16952c5925f972d5a65e6a8427de524a737aab8abd45016c36279917d2360128"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4397,
+      "sha256": "eb54463ef24368895c812c9117e677a59bd2379f80da85515e19b473f310e4ed"
+    }
+  },
+  {
+    "name": "Domine",
+    "slug": "domine",
+    "source": "https://github.com/google/fonts/tree/main/ofl/domine",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "domine_18_2.ef",
+        "bytes": 20162,
+        "sha256": "58c4604071a67a6690d19d8905c0691d270ad406c533d47b518ebda889439250"
+      },
+      {
+        "size": 22,
+        "file": "domine_22_2.ef",
+        "bytes": 26091,
+        "sha256": "cb6fd1f05a62ce80b5fdd975055f390c62c93914b95db9e63e6434768cbdf9ae"
+      },
+      {
+        "size": 24,
+        "file": "domine_24_2.ef",
+        "bytes": 29642,
+        "sha256": "10adaa1aa87162faa569e5308195f21bb795c646d284eea3ec00ebe90fc8c66b"
+      },
+      {
+        "size": 25,
+        "file": "domine_25_2.ef",
+        "bytes": 31376,
+        "sha256": "8755d9261ed4bf6c3698c188d67cb6448d532e75947d9054dd5d68419e641119"
+      },
+      {
+        "size": 28,
+        "file": "domine_28_2.ef",
+        "bytes": 37743,
+        "sha256": "3dfc16036a6fdd213a1294839e902d9a09e8f88701ed672fa365338f70810f83"
+      },
+      {
+        "size": 30,
+        "file": "domine_30_2.ef",
+        "bytes": 41706,
+        "sha256": "648277ff10307401f4fd4e0a2663120fcb26a1393aedcfaad55722568af18bcb"
+      },
+      {
+        "size": 36,
+        "file": "domine_36_2.ef",
+        "bytes": 57078,
+        "sha256": "a2842a4a086fac714b433b2156a9ce0c23faba7d232768d7aa085dd15205dc64"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4713,
+      "sha256": "4931b601cf50f9e6ee749ae76778a067fb2e0df4296f08d095ef38afc526a5e4"
+    }
+  },
+  {
+    "name": "Bitter",
+    "slug": "bitter",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bitter",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "bitter_18_2.ef",
+        "bytes": 23130,
+        "sha256": "85c5192f6e1ba35895766cd0ab2471b6efc85af5f787e5319d95063b06b7c1e3"
+      },
+      {
+        "size": 22,
+        "file": "bitter_22_2.ef",
+        "bytes": 30190,
+        "sha256": "0ff88704352bc805f526624663b76dc6e126f96466b0e03519110b582f1957fa"
+      },
+      {
+        "size": 24,
+        "file": "bitter_24_2.ef",
+        "bytes": 34064,
+        "sha256": "93253e2989c0db041991234b03d7dc2a4dc8bc919af2c71d0ca805598b25dd7b"
+      },
+      {
+        "size": 25,
+        "file": "bitter_25_2.ef",
+        "bytes": 36358,
+        "sha256": "9eb48c4a24a864ad0cea4e2760f2034bbf20d6b0a84a9ae295e27dd257e98271"
+      },
+      {
+        "size": 28,
+        "file": "bitter_28_2.ef",
+        "bytes": 43245,
+        "sha256": "7a9c84cc991ef1d9076a811ece324fb6e16887257c0499fe173d4a769eeb99da"
+      },
+      {
+        "size": 30,
+        "file": "bitter_30_2.ef",
+        "bytes": 48341,
+        "sha256": "40ca08f1bc6a8375a774b012ac202b5e66562fb0e5ff9c7c3f1bccff777fc992"
+      },
+      {
+        "size": 36,
+        "file": "bitter_36_2.ef",
+        "bytes": 65510,
+        "sha256": "18e52af3f44d5d60050a57ad5cace5d4f763e87a701c79fcce5a83d93bddadd7"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4424,
+      "sha256": "152a1e283e23b42c4940da4c72f2f5bebaa17969cb77c76d7af05903846006f1"
+    }
+  },
+  {
+    "name": "Fraunces",
+    "slug": "fraunces",
+    "source": "https://github.com/google/fonts/tree/main/ofl/fraunces",
+    "axes": {
+      "opsz": 12,
+      "wght": 400,
+      "SOFT": 50,
+      "WONK": 1
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "fraunces_18_2.ef",
+        "bytes": 22034,
+        "sha256": "b4a009807259e69693260d125796c3a7dce1621d7bca31ca21fc9ca6fcb79229"
+      },
+      {
+        "size": 22,
+        "file": "fraunces_22_2.ef",
+        "bytes": 28641,
+        "sha256": "73f89e88800eab00eb9d65934f21a4bae5078cf1942f76c4c45e921313a1d745"
+      },
+      {
+        "size": 24,
+        "file": "fraunces_24_2.ef",
+        "bytes": 32169,
+        "sha256": "3d2caeb7a19cf473ee0420f836e9a122ed476b1f71cc1c2b65058b7e124b46d7"
+      },
+      {
+        "size": 25,
+        "file": "fraunces_25_2.ef",
+        "bytes": 34186,
+        "sha256": "5405dd36a2b98271c45281e16679c8622de81bd65de88fbd10336acae16704ce"
+      },
+      {
+        "size": 28,
+        "file": "fraunces_28_2.ef",
+        "bytes": 40639,
+        "sha256": "d978b81a65ffa54d4a17c7f3541d7fc5c56bc9b2f3abc5af5d69881fd8798727"
+      },
+      {
+        "size": 30,
+        "file": "fraunces_30_2.ef",
+        "bytes": 45705,
+        "sha256": "5458f861cafe8dbeec7ac865147cc915a47f54da35beb1bb497e4e2bb6e69280"
+      },
+      {
+        "size": 36,
+        "file": "fraunces_36_2.ef",
+        "bytes": 62076,
+        "sha256": "2d537874ddf8e4a5a7414feab8ab6bd7fee6d23d930242e98db8efdea493acc2"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4391,
+      "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+    }
+  },
+  {
+    "name": "Averia Serif Libre",
+    "slug": "averiaseriflibre",
+    "source": "https://github.com/google/fonts/tree/main/ofl/averiaseriflibre",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "averiaseriflibre_18_2.ef",
+        "bytes": 9991,
+        "sha256": "abdbb1455c9f2f6b1d4842d9ee5c320ab41531ec8f174dfa27278871239e60c1"
+      },
+      {
+        "size": 22,
+        "file": "averiaseriflibre_22_2.ef",
+        "bytes": 12682,
+        "sha256": "009e1ced7820d2b7eee1505e1adb9f6065c08065756996c86427ef3c9a63b753"
+      },
+      {
+        "size": 24,
+        "file": "averiaseriflibre_24_2.ef",
+        "bytes": 14227,
+        "sha256": "99abb3d76d0f34b55b204cfba85572a0da833d0301de69375dd4356319e7c143"
+      },
+      {
+        "size": 25,
+        "file": "averiaseriflibre_25_2.ef",
+        "bytes": 14608,
+        "sha256": "0078ea68a2ad68b92a5b295bf133096100323519360e9d3a26de539d79791976"
+      },
+      {
+        "size": 28,
+        "file": "averiaseriflibre_28_2.ef",
+        "bytes": 17013,
+        "sha256": "4d174ac444e67bb431688d098a514697d13c0f54acb7a8ff9effe12366e43bfa"
+      },
+      {
+        "size": 30,
+        "file": "averiaseriflibre_30_2.ef",
+        "bytes": 18794,
+        "sha256": "2d91688579cd7ceb0b2af772721bab8ca6f18ed7d581aa02ccee8d51e57ee3f6"
+      },
+      {
+        "size": 36,
+        "file": "averiaseriflibre_36_2.ef",
+        "bytes": 25355,
+        "sha256": "423260a2a9781b1f3ea710cfd27b293befb99e96fcce07fcf0790ceaf8fd3681"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4402,
+      "sha256": "46239ba6485d28553fd944da4ad32a00d9c403aa1c3e111676b0b96fe458d1d4"
+    }
+  },
+  {
+    "name": "IM Fell English",
+    "slug": "imfellenglish",
+    "source": "https://github.com/google/fonts/tree/main/ofl/imfellenglish",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "imfellenglish_18_2.ef",
+        "bytes": 16097,
+        "sha256": "125fd19fffce71b90c9b2d394dcd9a92627e690c6df0f88bdfeedfdb04e2aa92"
+      },
+      {
+        "size": 22,
+        "file": "imfellenglish_22_2.ef",
+        "bytes": 19693,
+        "sha256": "65119abb127a23a7d3a93af9e8c047ce5b8fe75f1934d051c0d08f8e792ea8a2"
+      },
+      {
+        "size": 24,
+        "file": "imfellenglish_24_2.ef",
+        "bytes": 22587,
+        "sha256": "bb988c26371d8978a99833673abd16f8508543c53dc39dc80df0de9350fa1552"
+      },
+      {
+        "size": 25,
+        "file": "imfellenglish_25_2.ef",
+        "bytes": 24753,
+        "sha256": "05da4c18041563723f456b6779f0f29301978b4239dac3ae58ae05162ee52a6f"
+      },
+      {
+        "size": 28,
+        "file": "imfellenglish_28_2.ef",
+        "bytes": 28635,
+        "sha256": "f7cd70f854b88ce9a72b676e1ed049df5daf57bd3e566814e2b49e1ccaf61e4a"
+      },
+      {
+        "size": 30,
+        "file": "imfellenglish_30_2.ef",
+        "bytes": 32187,
+        "sha256": "75953ebff4ec8ea4a06c5ec5fbdc372d2c0a561853fc335d7f9cfd905553c3ae"
+      },
+      {
+        "size": 36,
+        "file": "imfellenglish_36_2.ef",
+        "bytes": 43617,
+        "sha256": "61a6478fe0d098d90f328ead62261fc99d1554c7278d60877f4e5f5ff9a40912"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773"
+    }
+  },
+  {
+    "name": "Atkinson Hyperlegible Next",
+    "slug": "atkinsonnext",
+    "source": "https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "atkinsonnext_18_2.ef",
+        "bytes": 14808,
+        "sha256": "d782c9be40d4d102c8e6b7c939fa012b27a4bd9ad61bc9f8ce5bf673f7feaad5"
+      },
+      {
+        "size": 22,
+        "file": "atkinsonnext_22_2.ef",
+        "bytes": 18759,
+        "sha256": "a0c3ceb265e42ef2b23fd09dad3cab6fdf5b1a62298266cde83f919fac166ce6"
+      },
+      {
+        "size": 24,
+        "file": "atkinsonnext_24_2.ef",
+        "bytes": 21219,
+        "sha256": "2f3fbb6c147f520a4657bd596a85c3eaa42e772c0b6925153c49dfce0355be22"
+      },
+      {
+        "size": 25,
+        "file": "atkinsonnext_25_2.ef",
+        "bytes": 22302,
+        "sha256": "3d08d6046057edb9a25763f5c6399e8de5911138f7f22b8a2a16c244c1059bc7"
+      },
+      {
+        "size": 28,
+        "file": "atkinsonnext_28_2.ef",
+        "bytes": 26149,
+        "sha256": "2127c4030a1de40f6b3e5d211c3ed65969451eb0d44f90c8bbe6c95b448d7452"
+      },
+      {
+        "size": 30,
+        "file": "atkinsonnext_30_2.ef",
+        "bytes": 29112,
+        "sha256": "cca3fde001da6deb1450f76a32cf60167d936d5b759a012910cfb43c66e1e150"
+      },
+      {
+        "size": 36,
+        "file": "atkinsonnext_36_2.ef",
+        "bytes": 39287,
+        "sha256": "55d9a710f533196da9bd4f619a8d96e4f6f0fcd2c9882e14b6151c05a358aae9"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4431,
+      "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030"
+    }
+  },
+  {
+    "name": "Noto Sans",
+    "slug": "notosans",
+    "source": "https://github.com/google/fonts/tree/main/ofl/notosans",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "notosans_18_2.ef",
+        "bytes": 31728,
+        "sha256": "53ba5488a44345ff9fd2c680c5a759983eb8a3c42979b1b7051e16d1c31b739c"
+      },
+      {
+        "size": 22,
+        "file": "notosans_22_2.ef",
+        "bytes": 41078,
+        "sha256": "cc8c3167f2fd65f8388e866b2cedc8aa0d237c39772a4ef8291d75e2fa5a242c"
+      },
+      {
+        "size": 24,
+        "file": "notosans_24_2.ef",
+        "bytes": 46759,
+        "sha256": "00b36055da68ea1453d360ba9b4022a52af29ec6d2209925597c9af04fd607b8"
+      },
+      {
+        "size": 25,
+        "file": "notosans_25_2.ef",
+        "bytes": 49056,
+        "sha256": "dd48ec85ee7c97dec50c38991a7b3ef9170da5d30b3220d1cfa612d3f1273558"
+      },
+      {
+        "size": 28,
+        "file": "notosans_28_2.ef",
+        "bytes": 58778,
+        "sha256": "4d2bf897a7ffe2ee199d2e6ab84485768f6af12e971ac972650092abce965be0"
+      },
+      {
+        "size": 30,
+        "file": "notosans_30_2.ef",
+        "bytes": 65822,
+        "sha256": "4b5fc3f9e1d5a6f0847cb7c0dcd1f99cb1dd4af431ff1263e3d090587243156f"
+      },
+      {
+        "size": 36,
+        "file": "notosans_36_2.ef",
+        "bytes": 88513,
+        "sha256": "4d4f865e567f17a29bdc17b1583030408be55bd3ce7c1ce47dd469f680be80ad"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4396,
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+    }
+  },
+  {
+    "name": "Source Sans 3",
+    "slug": "sourcesans3",
+    "source": "https://github.com/google/fonts/tree/main/ofl/sourcesans3",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "sourcesans3_18_2.ef",
+        "bytes": 21312,
+        "sha256": "a03361901af8c7eaa11d25215bf0c3683940edb9fa27811065fe572d4b8538f8"
+      },
+      {
+        "size": 22,
+        "file": "sourcesans3_22_2.ef",
+        "bytes": 26857,
+        "sha256": "8af0a21dc3abcd4420652b19c316c8abffdff88c74cb3318d56bd72acc2aca06"
+      },
+      {
+        "size": 24,
+        "file": "sourcesans3_24_2.ef",
+        "bytes": 29999,
+        "sha256": "dbc2af3270f3835c05c182b599debef7f312abd4f5e6c19751fd518d3b7f68fe"
+      },
+      {
+        "size": 25,
+        "file": "sourcesans3_25_2.ef",
+        "bytes": 31692,
+        "sha256": "65828eda4e71e8f4b7da971fadc24bff4da9a82423994861190df96ce2ec5e09"
+      },
+      {
+        "size": 28,
+        "file": "sourcesans3_28_2.ef",
+        "bytes": 37387,
+        "sha256": "8b6c176c54ee86ab6e5aa5d202d551b2ded69bee1a2ac70a09cec75b78206336"
+      },
+      {
+        "size": 30,
+        "file": "sourcesans3_30_2.ef",
+        "bytes": 41657,
+        "sha256": "07054c9abaf5dee450a58dbcf91002b693e26f25d22b6c2ddd6c9e68445e00d7"
+      },
+      {
+        "size": 36,
+        "file": "sourcesans3_36_2.ef",
+        "bytes": 55754,
+        "sha256": "4aa9eec100bb9c482ef159a689effd3f8a38a79d9658aed9e852c95fdf3b39b1"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4579,
+      "sha256": "09746787287a289323b0ec3cff4d1a4a801331b82b7207c1e186f5d26619a392"
+    }
+  },
+  {
+    "name": "Fira Sans",
+    "slug": "firasans",
+    "source": "https://github.com/google/fonts/tree/main/ofl/firasans",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "firasans_18_2.ef",
+        "bytes": 27854,
+        "sha256": "3be5a99e705f1d967cc9abf664074708947d38b804ff4a1bf6ad580aaff6c5b0"
+      },
+      {
+        "size": 22,
+        "file": "firasans_22_2.ef",
+        "bytes": 35322,
+        "sha256": "211e5d1e5c0cac2525f66c890bfb1b76b22f8094dbd6446eff2947820dcbcde0"
+      },
+      {
+        "size": 24,
+        "file": "firasans_24_2.ef",
+        "bytes": 39669,
+        "sha256": "148de755d6adbabc45a2b5dbf2db965a40fe4d8ac9ff85f354f02671628de380"
+      },
+      {
+        "size": 25,
+        "file": "firasans_25_2.ef",
+        "bytes": 43430,
+        "sha256": "cf4537aa810f0a6b10e0919bdcf6a107084db79914f8bd4b31b73287ce2d819f"
+      },
+      {
+        "size": 28,
+        "file": "firasans_28_2.ef",
+        "bytes": 50305,
+        "sha256": "22d00af7ad567870baa84f6f01b7ac30af40467995f48dbe02f42cb09c061f88"
+      },
+      {
+        "size": 30,
+        "file": "firasans_30_2.ef",
+        "bytes": 55864,
+        "sha256": "f885610b0fa455f579f60500afa9f859eba27440b6932bedc37c8cff2eb3db9f"
+      },
+      {
+        "size": 36,
+        "file": "firasans_36_2.ef",
+        "bytes": 77557,
+        "sha256": "27f39e43776dd6559435bfa91dbc2bc8b6096b71b5072cdb7f84a192c21a3b04"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4370,
+      "sha256": "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd"
+    }
+  },
+  {
+    "name": "Andika",
+    "slug": "andika",
+    "source": "https://github.com/google/fonts/tree/main/ofl/andika",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "andika_18_2.ef",
+        "bytes": 29861,
+        "sha256": "d40832387a866b9824e7ed393107a86fd223bd2d2136029f814c33bb4513e3e2"
+      },
+      {
+        "size": 22,
+        "file": "andika_22_2.ef",
+        "bytes": 37968,
+        "sha256": "db8ba7bac72491933b334f3adecbded179a6d617423e4df4a6b10807eba05d7b"
+      },
+      {
+        "size": 24,
+        "file": "andika_24_2.ef",
+        "bytes": 43354,
+        "sha256": "b1855313917d3cfe6c429b77ad82f60b2793a118d95dda67df84f0f57484dcb2"
+      },
+      {
+        "size": 25,
+        "file": "andika_25_2.ef",
+        "bytes": 47232,
+        "sha256": "a3965e2c75b9c0cd26aecb77bdc5c999c7482bacc7de9be4e45b34090b7c9ee1"
+      },
+      {
+        "size": 28,
+        "file": "andika_28_2.ef",
+        "bytes": 55208,
+        "sha256": "d863c274596f89eed2fd67521706b8f67757a85dddabf4a17e09959b80cc25f6"
+      },
+      {
+        "size": 30,
+        "file": "andika_30_2.ef",
+        "bytes": 60925,
+        "sha256": "34d332c49049224430953ffd187b944c580479bd085d3f5f30446538e2595e04"
+      },
+      {
+        "size": 36,
+        "file": "andika_36_2.ef",
+        "bytes": 83656,
+        "sha256": "d71902bc7d62cf62c6ccbd099c010677df50acec6654d68749733d66c124557f"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4506,
+      "sha256": "43ee152fcd7be0c6eb3468f3012e776cb75bf88f5dec548be0aa4619bf438f9e"
+    }
+  },
+  {
+    "name": "Lexend",
+    "slug": "lexend",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lexend",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "lexend_18_2.ef",
+        "bytes": 22507,
+        "sha256": "cbab31cc72c4cf3584c51dcbb3898d62a268d208395a75e5e9aa47d4c08a9414"
+      },
+      {
+        "size": 22,
+        "file": "lexend_22_2.ef",
+        "bytes": 29029,
+        "sha256": "3607aa09986720f4e7e817b6910213f5c45c39b9021b3d205c16cd8a1aabb7a0"
+      },
+      {
+        "size": 24,
+        "file": "lexend_24_2.ef",
+        "bytes": 32888,
+        "sha256": "e43b917a5c04f9d4d93345c753468da43cf88e9e97ee9e9123c4e5d028e02fb5"
+      },
+      {
+        "size": 25,
+        "file": "lexend_25_2.ef",
+        "bytes": 34952,
+        "sha256": "3750e1837abddf072364e6544fdde3b58a0a458aeaa0d98300e84fb1f1e68ce5"
+      },
+      {
+        "size": 28,
+        "file": "lexend_28_2.ef",
+        "bytes": 41321,
+        "sha256": "3be466226600c9ae96290bd12b0b3f76e36fa3170418a70b74e6e1c99f6453d2"
+      },
+      {
+        "size": 30,
+        "file": "lexend_30_2.ef",
+        "bytes": 46332,
+        "sha256": "66229753e3177c2d2cb19543e074073be6268d05ba6025b8b28f7832507cbe1d"
+      },
+      {
+        "size": 36,
+        "file": "lexend_36_2.ef",
+        "bytes": 63330,
+        "sha256": "3cc361974c5d06c0d84299b734c42dea28b029972a54d850d1fe0c2e59343347"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4436,
+      "sha256": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd"
+    }
+  },
+  {
+    "name": "Inter",
+    "slug": "inter",
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "axes": {
+      "opsz": 12,
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "inter_18_2.ef",
+        "bytes": 31178,
+        "sha256": "79618d78aa3b1c7293f5627933667e0287ce07476a894a5c126cd188fed01ffa"
+      },
+      {
+        "size": 22,
+        "file": "inter_22_2.ef",
+        "bytes": 40761,
+        "sha256": "7efe0aae4568a0fdd299b6d65ef8482c14812dfa4616ac7ca1877c589e6b7233"
+      },
+      {
+        "size": 24,
+        "file": "inter_24_2.ef",
+        "bytes": 45911,
+        "sha256": "622aa1445fa3b9555d80ccf2057b0d28fdec603160ce17a8c43be4b3942627ca"
+      },
+      {
+        "size": 25,
+        "file": "inter_25_2.ef",
+        "bytes": 49653,
+        "sha256": "1b8aaac0b6e78e3b168f95ef9c46d77671e26939f40100f3efab691aa7b8d9eb"
+      },
+      {
+        "size": 28,
+        "file": "inter_28_2.ef",
+        "bytes": 58463,
+        "sha256": "dd990ea72925c594f6df45682826c565e7cde0b6dcab3041864a4c75c4f57049"
+      },
+      {
+        "size": 30,
+        "file": "inter_30_2.ef",
+        "bytes": 65386,
+        "sha256": "cea7a399b4f454e0fd0f22c46bf187eddcfe2319512dc2178195ecbc23a62175"
+      },
+      {
+        "size": 36,
+        "file": "inter_36_2.ef",
+        "bytes": 89037,
+        "sha256": "f1d8cf27c8af30c468e34204c5c4192c4a5f6f7509d0cf332d7e158035489672"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    }
+  },
+  {
+    "name": "Recursive Casual",
+    "slug": "recursivecasual",
+    "source": "https://github.com/google/fonts/tree/main/ofl/recursive",
+    "axes": {
+      "MONO": 0,
+      "CASL": 1,
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "recursivecasual_18_2.ef",
+        "bytes": 21517,
+        "sha256": "b0bc343f7b30b128e8459af5137e386866b1da0eb0de30fa44c03ce0d622b147"
+      },
+      {
+        "size": 22,
+        "file": "recursivecasual_22_2.ef",
+        "bytes": 28294,
+        "sha256": "08c14aa084207e7fcc4315e3ba491ff9f35f79e6bf5c2089bcd14a1911638d67"
+      },
+      {
+        "size": 24,
+        "file": "recursivecasual_24_2.ef",
+        "bytes": 32370,
+        "sha256": "d00a22dbf6d3ed4fdbf87d99f6d19c726bba1a9446f6a78f491710684fcadcbe"
+      },
+      {
+        "size": 25,
+        "file": "recursivecasual_25_2.ef",
+        "bytes": 34465,
+        "sha256": "dbc69b13984a47371217c63527fbf495d0ba1a1fa26475a1663bb5e05c866685"
+      },
+      {
+        "size": 28,
+        "file": "recursivecasual_28_2.ef",
+        "bytes": 40812,
+        "sha256": "2ab2e28d594aed5af0dd29196da10c11658784a267eb5f63b3170dac5bc1baa4"
+      },
+      {
+        "size": 30,
+        "file": "recursivecasual_30_2.ef",
+        "bytes": 45298,
+        "sha256": "2e104e0f6a133f2d7e659d4dc7a9f7957ecda62d7d1ff1cd71c3fff54d90b3c2"
+      },
+      {
+        "size": 36,
+        "file": "recursivecasual_36_2.ef",
+        "bytes": 60827,
+        "sha256": "6c66f8f1d9af719c52f54966a6bc9aaf9ed66db22915cb99e1ea578a7c687389"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4389,
+      "sha256": "f9f539cf7549bd417159dbdb9c400943a5b60a7366c2c6fbde9f095173d82479"
+    }
+  },
+  {
+    "name": "Playpen Sans",
+    "slug": "playpensans",
+    "source": "https://github.com/google/fonts/tree/main/ofl/playpensans",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "playpensans_18_2.ef",
+        "bytes": 26089,
+        "sha256": "bde87e8c06fa65fac13cb76b11ffbd144ff0777f716963942f73dfe514c164d3"
+      },
+      {
+        "size": 22,
+        "file": "playpensans_22_2.ef",
+        "bytes": 34112,
+        "sha256": "b80f2f7d7c099699b4262630852539b411832fe8b34e5d31eb4bf5b2ad7b0e77"
+      },
+      {
+        "size": 24,
+        "file": "playpensans_24_2.ef",
+        "bytes": 38428,
+        "sha256": "c4bcba304b1a5e1c09adbbb7c4db4f9246242dcbfd8e71d670db5198934b866a"
+      },
+      {
+        "size": 25,
+        "file": "playpensans_25_2.ef",
+        "bytes": 40996,
+        "sha256": "d4bbf31b7c260ea32472555fddb8ce3065806df29117047f31540da106825a2b"
+      },
+      {
+        "size": 28,
+        "file": "playpensans_28_2.ef",
+        "bytes": 49055,
+        "sha256": "bed100fe539cab623da0ad9a6f5c6b1abe2f3e4e6d1af82f0818af24c8bcefd9"
+      },
+      {
+        "size": 30,
+        "file": "playpensans_30_2.ef",
+        "bytes": 54699,
+        "sha256": "6ece94486e6a44318d22d5bb6f8d2ccd1fd9019c8a773a656da2c513c50e1053"
+      },
+      {
+        "size": 36,
+        "file": "playpensans_36_2.ef",
+        "bytes": 74220,
+        "sha256": "2d3aea2a92eb1f13f0519d43395638c47329792ea289415e92393f82ef7dbab3"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4399,
+      "sha256": "59440310cc2c539b53c835306f74ac8c01f1ece58bf4c65e556fca275b80a730"
+    }
+  },
+  {
+    "name": "Delius",
+    "slug": "delius",
+    "source": "https://github.com/google/fonts/tree/main/ofl/delius",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "delius_18_2.ef",
+        "bytes": 11363,
+        "sha256": "f399d1b3dafd70e6310e5cd50f5ce548e1d18018fa7bb52f22cb5cda1b6df100"
+      },
+      {
+        "size": 22,
+        "file": "delius_22_2.ef",
+        "bytes": 14475,
+        "sha256": "7744eac418446fa9f9811df270c0982f47bc32505d468c335dca202e18c36eae"
+      },
+      {
+        "size": 24,
+        "file": "delius_24_2.ef",
+        "bytes": 16512,
+        "sha256": "0cb7b5d8cedbd74e1865ab473fe94212e25131c85e7924b617798f0910b5b752"
+      },
+      {
+        "size": 25,
+        "file": "delius_25_2.ef",
+        "bytes": 17206,
+        "sha256": "055fae3654ef9472fc9b246d557a90f5e9329e424348782c9ab520a4a69940c1"
+      },
+      {
+        "size": 28,
+        "file": "delius_28_2.ef",
+        "bytes": 20729,
+        "sha256": "8f1dafdde5574e855aaaa27831e89ed2a3a88cd124570dd935959541b36db243"
+      },
+      {
+        "size": 30,
+        "file": "delius_30_2.ef",
+        "bytes": 22801,
+        "sha256": "187e77163e802eccc84de2c38738b5e12178650c0aabc3f19160a0f8f8203847"
+      },
+      {
+        "size": 36,
+        "file": "delius_36_2.ef",
+        "bytes": 30555,
+        "sha256": "960f916ec4a09de56be4a2eacf94fb68896a433b27d86c7dd0799122462d6aff"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4500,
+      "sha256": "d8eb8611f8c98d20cbf18a28425652d6022dc2a5cca15026b920f1f2bc92a612"
+    }
+  },
+  {
+    "name": "Nunito",
+    "slug": "nunito",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nunito",
+    "axes": {
+      "wght": 400
+    },
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "nunito_18_2.ef",
+        "bytes": 21767,
+        "sha256": "c24a192d1d72b4733f42399b1eb6c8d45d95ee8bf40a2aa24994263b88604647"
+      },
+      {
+        "size": 22,
+        "file": "nunito_22_2.ef",
+        "bytes": 28021,
+        "sha256": "4915d17bc62c8ce4206dfcb655cf7005517101c42f4567871828ccf318174f40"
+      },
+      {
+        "size": 24,
+        "file": "nunito_24_2.ef",
+        "bytes": 31642,
+        "sha256": "b27ff483406b6347fb6d15bdca366d1193193668041fe8d9c804542dc036a966"
+      },
+      {
+        "size": 25,
+        "file": "nunito_25_2.ef",
+        "bytes": 33696,
+        "sha256": "9037331dd387833b27623f4ea098e62885d378f1212dfd4da3f19097fb0a9687"
+      },
+      {
+        "size": 28,
+        "file": "nunito_28_2.ef",
+        "bytes": 39869,
+        "sha256": "893b198cc521ba7e7a9b0a5482fbb5f679f54cbb3de58393a551cd7a27242317"
+      },
+      {
+        "size": 30,
+        "file": "nunito_30_2.ef",
+        "bytes": 44759,
+        "sha256": "a5448b38d675c905dcaa028ea97cf0fc7dec04c2329c62f74765e609c7f5f314"
+      },
+      {
+        "size": 36,
+        "file": "nunito_36_2.ef",
+        "bytes": 60078,
+        "sha256": "862aab084c4e6f3be3ea0a0ac87b73d5682684c66c5e6223165f3b1332347080"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4385,
+      "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+    }
+  },
+  {
+    "name": "Courier Prime",
+    "slug": "courierprime",
+    "source": "https://github.com/google/fonts/tree/main/ofl/courierprime",
+    "axes": {},
+    "license": "SIL Open Font License 1.1",
+    "assets": [
+      {
+        "size": 18,
+        "file": "courierprime_18_2.ef",
+        "bytes": 14984,
+        "sha256": "0456f0bf4505ae9c22f6eeb32f8ccab0dfac474e8d3abc7b6307498dc28c0b17"
+      },
+      {
+        "size": 22,
+        "file": "courierprime_22_2.ef",
+        "bytes": 19545,
+        "sha256": "21879d94a4ae1096c063700e6f5e62fef08a3c203dab362697d3795c8185b71c"
+      },
+      {
+        "size": 24,
+        "file": "courierprime_24_2.ef",
+        "bytes": 21799,
+        "sha256": "8cc9f2efd51314640991195760dbdf2bcfa54ea7caeb81097437baf7faacd02e"
+      },
+      {
+        "size": 25,
+        "file": "courierprime_25_2.ef",
+        "bytes": 23948,
+        "sha256": "56cbe67a8c2a7aacd641dfa3f121f9c675566ad54456d5e7beca6d16c6c53abb"
+      },
+      {
+        "size": 28,
+        "file": "courierprime_28_2.ef",
+        "bytes": 27431,
+        "sha256": "357aa37d3f611fdf567a7d30a9b5218f8ff6bcff431ffc760623b22936557818"
+      },
+      {
+        "size": 30,
+        "file": "courierprime_30_2.ef",
+        "bytes": 30990,
+        "sha256": "aab6786962c44386b4fa047a51c940df6096f9551100e6d8cfbd03341028a309"
+      },
+      {
+        "size": 36,
+        "file": "courierprime_36_2.ef",
+        "bytes": 41991,
+        "sha256": "a36bdc403c2045bbe4ea63fdca24047c93c60087cc8b8fb4f75aec3d9571f051"
+      }
+    ],
+    "license_asset": {
+      "bytes": 4403,
+      "sha256": "9a755af092b494944c99f471be6fddd19b006a448fefdc4717e4ee0aa09a97b0"
+    }
+  }
+]
